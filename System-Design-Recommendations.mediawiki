@@ -1,0 +1,50 @@
+__TOC__
+
+= How to obtain scalability =
+
+== Number of servers ==
+Note: '''Everything is about money!'''
+
+''How many servers you have'' metric may be misleading because the amount of servers you have might be due traffic (service), quality of service (around the service) or because of bad architecture, poor implementation or legacy systems.
+Question: '''Can we shrink the no. of servers?'''
+
+: Reason: '''Segregation of responsibilities'''
+: Risk: '''What happens when one goes bad?'''
+: Cost: '''Does it worth it?'''
+: Solutions: '''Aggressive process monitoring'''
+
+== Programming Languages ==
+
+Languages have less and less impact. More impact has the ''architecture'' and ''design'' of that ''system'' on an incremental level.
+
+<pre>
+"Scalling isn't a one time thing that you do and you check the box, and now I'm done forever. It's a matter of taking incremental approaches to see what's the next thing that's the gating factor and is preventing from handling the traffic we have or that is going to be preventing us" - Eric Lindvall
+</pre>
+
+== Sharding data ==
+
+== Query patterns ==
+
+== Incremental improvements ==
+
+== Make things work vs performance ==
+
+== Job queue systems ==
+
+
+
+== ID generation as a service ==
+
+Moving ID generation out of the database. ID is globally unique in the system, and get it before you put the message in the queue. 
+
+When you have transitive issues when a record has been added in the DB, but the client wasn't notified, when you try again, the ID is already there
+
+Reason: '''Transitive issues'''. It's a great way to be sure the data is persistent.
+Solution: '''ID generation service'''
+Where is used: '''twitter''', '''etsy'''
+
+== Beefy database machine ==
+
+Not all the data is behaving the same way. Some data doesn't scale the same way as other data. 
+
+Consequence: NoSQL has been successful. 

@@ -1,6 +1,6 @@
-<h1> ===Installing KVM on centos 7 </h1>
-<pre> 
-Step 1 : verify that the machine can support Virtualization 
+<pre>   ===Installing KVM on centos 7 =====
+ 
+Step 1 : verify that the machine supports Virtualization 
         egrep '(vmx|svm)' /proc/cpuinfo 
 step 2: Install the following package
         login as root and then run : 

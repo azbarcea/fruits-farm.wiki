@@ -1,3 +1,5 @@
+__TOC__
+
 == Installing KVM on centos 7 ==
  
 === verify that the machine supports Virtualization ===

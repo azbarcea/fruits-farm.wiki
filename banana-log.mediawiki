@@ -1,0 +1,9 @@
+== Networking ==
+
+<pre>
+[root@banana ~]# hostname
+banana.farm.net
+[root@banana ~]# hostname -f
+banana
+</pre>
+

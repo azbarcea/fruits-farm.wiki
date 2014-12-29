@@ -19,7 +19,7 @@ step 4: verify that KVM is working
 step 1 : install the package bridge-utils
          yum -y install bridge-utils
 step 2 : create the network bridge interface 
-         vi /etc/sysconfig/network-scripts/ifcfg-br0  ==> and add the below content
+         vi /etc/sysconfig/network-scripts/ifcfg-br0  ==> and add the content below : 
          DEVICE=br0
          TYPE=Bridge
          BOOTPROTO=none

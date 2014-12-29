@@ -9,3 +9,4 @@ banana.farm.net
 banana
 </pre>
 
+[[Installing KVM]]

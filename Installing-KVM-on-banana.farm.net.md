@@ -1,7 +1,10 @@
-<pre>   ===Installing KVM on centos 7 =====
+== Installing KVM on centos 7 ==
  
-Step 1 : verify that the machine supports Virtualization 
-        egrep '(vmx|svm)' /proc/cpuinfo 
+=== verify that the machine supports Virtualization ===
+<pre>
+egrep '(vmx|svm)' /proc/cpuinfo 
+</pre>
+
 step 2: Install the following package
         login as root and then run : 
         yum install kvm libvirt python-virtinst qemu-kvm
@@ -43,6 +46,7 @@ Step 3 : modify the configuration file of the physical interface
          BRIDGE=br0
 
  step 4: restart the network 
-         systemctl restart network 
-        
+
+<pre>
+systemctl restart network 
 </pre>

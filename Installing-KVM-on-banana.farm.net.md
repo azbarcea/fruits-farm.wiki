@@ -42,9 +42,7 @@ Step 3 : modify the configuration file of the physical interface
          ONBOOT=yes
          BRIDGE=br0
 
-        
-
-
-
+ step 4: restart the network 
+         systemctl restart network 
         
 </pre>

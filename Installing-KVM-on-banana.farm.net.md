@@ -1,4 +1,5 @@
-===Installing KVM on centos 7 ======
+<h1> ===Installing KVM on centos 7 ====== </h1>
+<br>
 Step 1 : verify that the machine can support Virtualization
         egrep '(vmx|svm)' /proc/cpuinfo
 step 2: Install the following package
@@ -12,3 +13,5 @@ step 4: verify that KVM is working
 [root@banana ~]# virsh -c qemu:///system list
  Id    Name                           State
 ----------------------------------------------------
+
+</br>

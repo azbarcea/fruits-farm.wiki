@@ -2,7 +2,7 @@
 
 Something ... to log what I do.
 
-<pre>
+<pre class="bash">
 [root@banana ~]# hostname
 banana.farm.net
 [root@banana ~]# hostname -f

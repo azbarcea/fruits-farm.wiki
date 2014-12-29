@@ -1,5 +1,7 @@
 == Networking ==
 
+Something ... to log what I do.
+
 <pre>
 [root@banana ~]# hostname
 banana.farm.net

@@ -7,48 +7,64 @@ __TOC__
 egrep '(vmx|svm)' /proc/cpuinfo 
 </pre>
 
-step 2: Install the following package
-        login as root and then run : 
-        yum install kvm libvirt python-virtinst qemu-kvm
-step 3: Start libvirt daemon and enable it at boot time as:
-        systemctl start libvirtd
-        syetemctl enabled libvirtd
-step 4: verify that KVM is working 
+=== Install the following package ===
+<pre>
+yum install kvm libvirt python-virtinst qemu-kvm
+</pre>
 
+=== Start libvirt daemon and enable it at boot time as ===
+<pre>
+systemctl start libvirtd
+syetemctl enabled libvirtd
+</pre>
+
+=== verify that KVM is working  ===
+
+<pre>
 [root@banana ~]# virsh -c qemu:///system list
  Id    Name                           State
 ----------------------------------------------------
+</pre>
 
-========  setting up bridging =========
+===  setting up bridging ===
 
-step 1 : install the package bridge-utils
-         yum -y install bridge-utils
-step 2 : create the network bridge interface 
-         vi /etc/sysconfig/network-scripts/ifcfg-br0  ==> and add the content below : 
-         DEVICE=br0
-         TYPE=Bridge
-         BOOTPROTO=none
-         ONBOOT=yes
-         IPADDR=192.168.0.30
-         NETMASK=255.255.255.0
-         GATEWAY=192.168.0.254
-         DNS1=192.168.0.254
+==== install the package bridge-utils ====
+<pre>
+yum -y install bridge-utils
+</pre>
 
-Step 3 : modify the configuration file of the physical interface
-         vi /etc/sysconfig/network-scripts/ifcfg-eno1 == > modify it as follow : 
-         HWADDR=3C:D9:2B:4A:09:E8
-         TYPE=Ethernet
-         BOOTPROTO=none
-         PEERDNS=yes
-         IPV4_FAILURE_FATAL=no
-         IPV6INIT=no
-         NAME=eno1
-         UUID=7f3515e7-d896-45fb-acf1-cb8fdac92eef
-         ONBOOT=yes
-         BRIDGE=br0
+==== create the network bridge interface ====
+<pre>
+vi /etc/sysconfig/network-scripts/ifcfg-br0  ==> and add the content below : 
+DEVICE=br0
+TYPE=Bridge
+BOOTPROTO=none
+ONBOOT=yes
+IPADDR=192.168.0.30
+NETMASK=255.255.255.0
+GATEWAY=192.168.0.254
+DNS1=192.168.0.254
+</pre>
 
- step 4: restart the network 
+==== modify the configuration file of the physical interface ====
 
+modify it as follow :
+<pre>
+# vi /etc/sysconfig/network-scripts/ifcfg-eno1
+
+HWADDR=3C:D9:2B:4A:09:E8
+TYPE=Ethernet
+BOOTPROTO=none
+PEERDNS=yes
+IPV4_FAILURE_FATAL=no
+IPV6INIT=no
+NAME=eno1
+UUID=7f3515e7-d896-45fb-acf1-cb8fdac92eef
+ONBOOT=yes
+BRIDGE=br0
+</pre>
+
+==== restart the network  ====
 <pre>
 systemctl restart network 
 </pre>

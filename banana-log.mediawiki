@@ -9,4 +9,6 @@ banana.farm.net
 banana
 </pre>
 
-[[Installing KVM]]
+# [[Installing KVM]]
+# [[CentOS redirect DISPLAY]]
+# add new machine, configure, start installing it.

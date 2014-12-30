@@ -1,0 +1,40 @@
+set up spacewalk repository
+<pre>
+  rpm -Uvh http://yum.spacewalkproject.org/2.2/RHEL/6/x86_64/spacewalk-repo-2.2-1.el6.noarch.rpm
+  rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+</pre>
+
+Create a jackpack repository for java extra packages
+<pre>
+cd  /etc/yum.repos.d/
+</pre>
+
+Create a repo file called jpackage.repo with the following content
+<pre>
+[jpackage-generic]
+name=JPackage generic
+baseurl=http://mirrors.dotsrc.org/pub/jpackage/5.0/generic/free/
+#mirrorlist=http://www.jpackage.org/mirrorlist.php?dist=generic&type=free&release=5.0
+enabled=1
+gpgcheck=1
+gpgkey=http://www.jpackage.org/jpackage.asc
+</pre>
+  
+Install PostgreSQL database
+
+<pre>
+yum install spacewalk-setup-postgresql -y
+<pre>
+ 
+Install Spacewalk
+
+<pre>
+yum install spacewalk-postgresql -y
+</pre>
+  
+Configure Spacewalk
+
+<pre>
+spacewalk-setup --disconnected
+</pre>   
+ 

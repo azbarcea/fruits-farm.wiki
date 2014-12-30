@@ -1,0 +1,10 @@
+= About =
+
+Let's say you're in a LAn with 2 hosts:
+* <tt>banana</tt> - centOS 7
+* <tt>walnut</tt> - Win7
+
+And you want to redirect display from <tt>banana</tt> to <tt>walnut</tt>. How do you do it?
+
+
+

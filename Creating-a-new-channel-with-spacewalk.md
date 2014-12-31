@@ -2,7 +2,7 @@
 
 login to spacewalk using  the web interface as admin
 go to the menu channel ==> manage software channel ==> create a new channel
-Sample : How to create a channel for centos 7.0 64 bits ?
+Ex : To create a channel for centos 7.0 64 bits 
    Channel Name : Centos7.0-x86_64
    Channel label : centos7-x86_64 (always lower case )
    Parent channel : (should be blank)

@@ -9,3 +9,9 @@ e27ce887fb583c19deffb03e15e55225  avg2013flx-r3118-a6926.i386.deb
 </pre>
 
 = Install =
+
+<pre>
+$sudo dpkg -i avg2013flx-r3118-a6926.i386.deb
+
+$ sudo avgsetup
+</pre>

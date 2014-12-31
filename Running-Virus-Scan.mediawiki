@@ -1,5 +1,11 @@
+= Download = 
+
 = Install =
 
 <pre>
-# 
+$ wget http://download.avgfree.com/filedir/inst/avg2013flx-r3118-a6926.i386.deb
+...
+
+$ md5sum avg2013flx-r3118-a6926.i386.deb
+e27ce887fb583c19deffb03e15e55225  avg2013flx-r3118-a6926.i386.deb
 </pre>

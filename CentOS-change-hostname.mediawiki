@@ -61,4 +61,5 @@ farm.net
 
 = References =
 {{Reflist}}
+* http://www.how2centos.com/centos-5-change-hostname/
 * [http://www.rackspace.com/knowledge_center/article/centos-hostname-change]

@@ -14,20 +14,6 @@ NETWORKING=yes
 HOSTNAME=myserver.domain.com
 </pre>
 
-== Run <tt>hostname</tt> ==
-
-<pre>
-# hostname fruit.farm.net
-# hostname
-fruit.farm.net
-</pre>
-
-== Restart networking ==
-
-<pre>
-# /etc/init.d/network restart
-</pre>
-
 == Hosts File ==
 
 Change the host that is associated to your main <tt>IPaddress</tt> for your server, this is for internal networking (found at <tt>/etc/hosts</tt>):
@@ -46,6 +32,10 @@ fruit.farm.net
 </pre>
 
 == Restart networking ==
+
+<pre>
+# /etc/init.d/network restart
+</pre>
 
 = Verification =
 

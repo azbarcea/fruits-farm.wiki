@@ -1,3 +1,7 @@
+= Search = 
+
+apt-cache search antivirus
+
 = Download = 
 
 <pre>
@@ -11,21 +15,11 @@ e27ce887fb583c19deffb03e15e55225  avg2013flx-r3118-a6926.i386.deb
 = Install =
 
 <pre>
-$sudo dpkg -i avg2013flx-r3118-a6926.i386.deb
-
-$ sudo avgsetup
+sudo apt-get install clamav
 </pre>
 
 = Run =
-* start avg service
+* To check all files on the computer
 <pre>
-$ sudo avgctl –start“
-</pre>
-* update software
-<pre>
-$ sudo avgupdate
-</pre>
-* scan given file: 
-<pre>
-$ avgscan
+clamscan -r /
 </pre>

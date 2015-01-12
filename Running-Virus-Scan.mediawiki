@@ -23,3 +23,30 @@ sudo apt-get install clamav
 <pre>
 clamscan -r /
 </pre>
+
+=becks=
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3720957
+Engine version: 0.98.5
+Scanned directories: 24883
+Scanned files: 69582
+Infected files: 0
+Total errors: 20598
+Data scanned: 1733.07 MB
+Data read: 2180.13 MB (ratio 0.79:1)
+Time: 1474.578 sec (24 m 34 s)
+
+=Keg=
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3720957
+Engine version: 0.98.5
+Scanned directories: 25781
+Scanned files: 99854
+Infected files: 0
+Total errors: 20527
+Data scanned: 5032.93 MB
+Data read: 4689.88 MB (ratio 1.07:1)
+Time: 1751.133 sec (29 m 11 s)
+

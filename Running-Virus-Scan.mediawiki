@@ -17,11 +17,15 @@ $ sudo avgsetup
 </pre>
 
 = Run =
-
+* start avg service
+<pre>
 $ sudo avgctl –start“
-
-# update software
+</pre>
+* update software
+<pre>
 $ sudo avgupdate
-
-#scan given file: 
+</pre>
+* scan given file: 
+<pre>
 $ avgscan
+</pre>

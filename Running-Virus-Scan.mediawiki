@@ -37,6 +37,17 @@ Data scanned: 1733.07 MB
 Data read: 2180.13 MB (ratio 0.79:1)
 Time: 1474.578 sec (24 m 34 s)
 
+----------- SCAN SUMMARY -----------
+Known viruses: 3726645
+Engine version: 0.98.5
+Scanned directories: 24900
+Scanned files: 69584
+Infected files: 0
+Total errors: 20598
+Data scanned: 1749.92 MB
+Data read: 2239.09 MB (ratio 0.78:1)
+Time: 1236.051 sec (20 m 36 s)
+
 =Keg=
 
 ----------- SCAN SUMMARY -----------
@@ -50,3 +61,12 @@ Data scanned: 5032.93 MB
 Data read: 4689.88 MB (ratio 1.07:1)
 Time: 1751.133 sec (29 m 11 s)
 
+----------- SCAN SUMMARY -----------
+Known viruses: 3726645
+Engine version: 0.98.5
+Scanned directories: 25679
+Scanned files: 99959
+Infected files: 0
+Total errors: 20527
+Data scanned: 5104.54 MB
+Data read: 5142.12 MB (ratio 0.99:1)

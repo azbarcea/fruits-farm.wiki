@@ -70,3 +70,24 @@ Infected files: 0
 Total errors: 20527
 Data scanned: 5104.54 MB
 Data read: 5142.12 MB (ratio 0.99:1)
+
+
+-------------------------
+ERROR MESSAGE for system files: 
+
+/sys/fs/ecryptfs/version: Can't read file ERROR
+/sys/fs/ext4/sda1/inode_readahead_blks: Can't read file ERROR
+/sys/fs/ext4/sda1/mb_max_to_scan: Can't read file ERROR
+/sys/fs/ext4/sda1/msg_ratelimit_burst: Can't read file ERROR
+/sys/fs/ext4/sda1/delayed_allocation_blocks: Can't read file ERROR
+/sys/fs/ext4/sda1/max_writeback_mb_bump: Can't read file ERROR
+/sys/fs/ext4/sda1/mb_stream_req: Can't read file ERROR
+/sys/fs/ext4/sda1/mb_min_to_scan: Can't read file ERROR
+/sys/fs/ext4/sda1/mb_stats: Can't read file ERROR
+/sys/fs/ext4/sda1/err_ratelimit_burst: Can't read file ERROR
+/sys/fs/ext4/sda1/session_write_kbytes: Can't read file ERROR
+/sys/fs/ext4/sda1/lifetime_write_kbytes: Can't read file ERROR
+
+due to write only permission: 
+
+--w------- 1 root root 4096 Jan 13 00:25 trigger_fs_error

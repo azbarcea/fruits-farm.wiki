@@ -1,0 +1,75 @@
+__TOC__
+
+= Installing foreman on Centos 7 =
+
+== Prerequisites ==
+
+* Install the puppet repository
+<pre>
+rpm -ivh http://yum.puppetlabs.com/puppetlabs-release-el-7.noarch.rp
+</pre>
+
+* Install the epel repository for complementaries packages
+<pre class="brush:shell">
+yum -y install epel-release http://yum.theforeman.org/releases/1.7/el7/x86_64/foreman-release.rpm
+</pre>
+
+* Download the installer
+<pre>
+yum -y install foreman-installer
+</pre>
+
+== Install foreman ==
+
+The thing you have to know is: '''foreman-installer'''
+
+* Install and configure the module puppet ntp on foreman
+** download the module from puppetlabs.com
+** login to foreman from the command line <tt>cd /etc/puppet/modules</tt> and download the module
+** <pre> wget https://forgeapi.puppetlabs.com/v3/files/puppetlabs-ntp-3.3.0.tar.gz</pre>
+** and then install the module
+** <pre>puppet module install puppetlabs-ntp</pre>
+** verify that the module has been installed
+** <pre>puppet module list</pre>
+* Configure the <tt>ntp</tt> module into foreman 
+** Login to foreman from the web interface and go to '''Configure''' -> '''Puppet''' -> '''Classes''' then click on <tt>ntp</tt> -> '''smart class parameter''' -> '''select servers'''
+** Click on servers and specify the <tt>ntp</tt> server that you want to use
+** check the box override and the hit submit
+* Apply the class <tt>ntp</tt> to foreman 
+** go to '''Hosts''' -> '''all Hosts''' than select the foreman server and the click '''Edit''' -> '''Puppet class''' -> <tt>ntp</tt>
+** and hit submit to apply the module to the server.
+   
+== Adding a compute resource ==
+
+You need to install the appropriate package:
+<pre>
+yum -y install foreman-compute.noarch foreman-libvirt.noarch foreman-ovirt.noarch foreman-vmware.noarch 
+</pre>
+
+=== Adding a libvirt compute node ===
+
+* login onto the foreman server
+<pre>
+su - foreman -s /bin/bash
+</pre>
+
+* generate a  ssh key with no passphrase
+<pre>
+ssh-keygen  
+</pre>
+
+* copy publickey to libvirt host 
+<pre>
+ssh-copy-id root@livirt_host
+</pre>
+	 
+* login to foreman from the web interface 
+* Go to '''Infrastructure''' menu -> '''Compute resources''' -> '''New compute resource'''
+<pre>
+Name < name of your compute ressource>
+Provider : libvirt
+URl : qemu+ssh://root@<name of your libvirt host>/system
+Display type : SPICE
+<pre>
+* Deselect the console password
+* And then test the connection with your libvirt server

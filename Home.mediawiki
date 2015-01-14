@@ -16,6 +16,10 @@ __TOC__
 
 == Deployment ==
 
+=== Foreman ===
+
+[[Installing-foreman-on-centos-7|more]]
+
 == Configuration management ==
 
 == UIs ==

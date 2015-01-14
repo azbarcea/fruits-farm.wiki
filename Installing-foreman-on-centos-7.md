@@ -1,5 +1,5 @@
-#Install foreman on Centos 7
-
+#Installing foreman on Centos 7
+<pre>
 #install the puppet repository
 
 rpm -ivh http://yum.puppetlabs.com/puppetlabs-release-el-7.noarch.rp
@@ -55,3 +55,4 @@ URl : qemu+ssh://root@<name of your libvirt host>/system
 Display type : SPICE
 Deselect the console password
 And then test the connection with your libvirt server
+</pre>

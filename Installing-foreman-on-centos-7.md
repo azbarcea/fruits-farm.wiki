@@ -1,4 +1,4 @@
-0. Install foreman on Centos 7
+#Install foreman on Centos 7
 
 #install the puppet repository
 

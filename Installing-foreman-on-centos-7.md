@@ -45,7 +45,7 @@ yum -y install foreman-compute.noarch foreman-libvirt.noarch foreman-ovirt.noarc
  #generate a  ssh key with no passphrase
  ssh-keygen  
  # copy publickey to libvirt host 
-  ssh-copy-id root@<livirt_host>
+  ssh-copy-id root@livirt_host
 	 
 login to foreman from the web interface 
 Go to infrastructure menu / compute ressources / new compute ressource

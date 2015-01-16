@@ -1,3 +1,5 @@
+__TOC__
+
 = About =
 
 [https://github.com/Katello/katello Katello] is a [https://fedorahosted.org/katello/ Fedora] project, that now is packaged part of [https://access.redhat.com/documentation/en-US/Red_Hat_Satellite/6.0/html/Release_Notes/index.html Satellite].
@@ -8,6 +10,14 @@
 # yum -y install pulp-puppet-module-builder python-setuptools python-pulp-puppet-common
 </pre>
 
+= Install =
+
+= Configure =
+
+= Integrate with Foreman =
+
 = References =
 {{Reflist}}
-* https://fedorahosted.org/katello/wiki/Install
+* [https://fedorahosted.org/katello/wiki/Install Fedora Guide to Install Katello]
+* [https://github.com/Katello/katello-deploy katello-deploy] project on Katello's github account
+* [https://access.redhat.com/blogs/1169563/posts/1177083 Red Hat Satellite and Puppet]

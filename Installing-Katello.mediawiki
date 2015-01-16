@@ -2,6 +2,12 @@
 
 [https://github.com/Katello/katello Katello] is a [https://fedorahosted.org/katello/ Fedora] project, that now is packaged part of [https://access.redhat.com/documentation/en-US/Red_Hat_Satellite/6.0/html/Release_Notes/index.html Satellite].
 
+= Prerequisites =
+
+<pre>
+# yum -y install pulp-puppet-module-builder python-setuptools python-pulp-puppet-common
+</pre>
+
 = References =
 {{Reflist}}
 * https://fedorahosted.org/katello/wiki/Install

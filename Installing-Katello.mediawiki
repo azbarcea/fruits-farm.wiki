@@ -6,6 +6,8 @@ __TOC__
 
 = Prerequisites =
 
+* [[CentOS-hostname|Change hostname]] to <tt>raisin.farm.net</tt>
+
 <pre>
 # yum -y install pulp-puppet-module-builder python-setuptools python-pulp-puppet-common
 </pre>

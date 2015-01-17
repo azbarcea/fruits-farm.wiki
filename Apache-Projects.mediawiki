@@ -8,7 +8,10 @@
 ** ''architecture'': [https://github.com/tinkerpop/blueprints/wiki] - blueprints
 * Brooklin - 
 * Sirona
-* NiFi - [http://nifi.incubator.apache.org/docs/nifi-docs/overview.html Overview]
+* '''NiFi''' - [http://nifi.incubator.apache.org/docs/nifi-docs/overview.html Overview]
+* Tamaya
+* Gump - integration test framework
+
 
 == Ideas ==
 * example ... a graph with all nodes, based on tinkerpop.

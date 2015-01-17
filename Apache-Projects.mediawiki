@@ -1,2 +1,9 @@
 = by Category =
 * [http://projects.apache.org/indexes/category.html Apache Projects - #by:Category]
+
+== Selected ==
+
+* [http://www.tinkerpop.com/docs/3.0.0-SNAPSHOT Apache TinkerPop] - A Graph Computing Framework 
+** ''github'': [https://github.com/tinkerpop]
+** ''architecture'': [https://github.com/tinkerpop/blueprints/wiki] - blueprints
+* Brooklin - 

@@ -7,6 +7,9 @@
 ** ''github'': [https://github.com/tinkerpop]
 ** ''architecture'': [https://github.com/tinkerpop/blueprints/wiki] - blueprints
 * Brooklin - 
+* Sirona
+* NiFi - [http://nifi.incubator.apache.org/docs/nifi-docs/overview.html Overview]
 
 == Ideas ==
 * example ... a graph with all nodes, based on tinkerpop.
+* implement some workflows using NiFi. Also document our workflows.

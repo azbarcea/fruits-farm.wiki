@@ -21,4 +21,4 @@ __TOC__
 * [https://fedorahosted.org/katello/wiki/Install Fedora Guide to Install Katello]
 * [https://github.com/Katello/katello-deploy katello-deploy] project on Katello's github account
 * [https://access.redhat.com/blogs/1169563/posts/1177083 Red Hat Satellite and Puppet]
-* [https://access.redhat.com/solutions/367683] - Mock/Koji to create RPM
+* [https://access.redhat.com/solutions/367683] - [http://fedoraproject.org/wiki/Projects/Mock Mock]/Koji to create RPM

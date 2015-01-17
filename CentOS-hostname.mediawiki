@@ -1,0 +1,30 @@
+__TOC__
+
+= Hostname Change =
+
+<pre>
+# hostnamectl status
+(...)
+
+# hostnamectl set-hostname raisin.farm.net
+</pre>
+
+Check the host name again (Close the session and open new session using putty or console)
+
+<pre>
+# hostnamectl status
+   Static hostname: raisin.farm.net
+         Icon name: computer
+           Chassis: n/a
+        Machine ID: 33064014f0044839ab77dcfadd576710
+           Boot ID: d50180e0afc4499284c8c0d568f84352
+    Virtualization: other
+  Operating System: CentOS Linux 7 (Core)
+       CPE OS Name: cpe:/o:centos:centos:7
+            Kernel: Linux 3.10.0-123.13.2.el7.x86_64
+      Architecture: x86_64
+
+</pre>
+
+= References =
+* [http://www.itzgeek.com/how-tos/linux/centos-how-tos/change-hostname-in-centos-7-rhel-7.html www.itzgeek.com]

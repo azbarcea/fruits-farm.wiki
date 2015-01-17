@@ -1,0 +1,13 @@
+= Scenarios =
+
+
+= Responsibilities =
+
+* Application Controller
+* Service Manager
+* Orchestrator
+* Data Protection Manager
+* '''Virtual Machine Manager''' - create, modify hardware configuration, destroy, turn on, shutdown, view output (console), monitor usage.
+** using '''libvirt''' to manage '''kvm''' VMs. Other supported hypervisors or APIs, but not in scope: ''VMWare vSphere'', ''EC2''(cloud), ''Xen'', ''Rackspace'' (cloud).
+* Configuration Manager
+* Operations Manager

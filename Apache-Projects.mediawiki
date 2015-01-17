@@ -7,3 +7,6 @@
 ** ''github'': [https://github.com/tinkerpop]
 ** ''architecture'': [https://github.com/tinkerpop/blueprints/wiki] - blueprints
 * Brooklin - 
+
+== Ideas ==
+* example ... a graph with all nodes, based on tinkerpop.

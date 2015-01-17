@@ -1,0 +1,6 @@
+
+== Manage Services ==
+
+CentOS7 is using  <tt>systemd</tt>, and not <tt>upstart</tt>!
+
+''Reference'': [https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/chap-Managing_Services_with_systemd.html redhat - Managing Services with <tt>systemd</tt>]

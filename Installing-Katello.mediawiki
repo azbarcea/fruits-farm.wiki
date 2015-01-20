@@ -12,6 +12,12 @@ __TOC__
 # yum -y install pulp-puppet-module-builder python-setuptools python-pulp-puppet-common
 </pre>
 
+If you try to install the dev version ...
+
+<pre>
+# yum -y install git
+</pre>
+
 = Install =
 
 = Configure =

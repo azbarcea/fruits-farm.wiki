@@ -20,6 +20,47 @@ If you try to install the dev version ...
 
 = Install =
 
+== Install <tt>repos</tt> ==
+
+<pre>
+yum -y localinstall https://fedorapeople.org/groups/katello/releases/yum/2.0/katello/RHEL/7Server/x86_64/katello-repos-latest.rpm
+yum -y localinstall http://yum.theforeman.org/releases/1.6/el7/x86_64/foreman-release.rpm
+yum -y localinstall http://mirror.pnl.gov/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
+yum -y localinstall http://yum.puppetlabs.com/puppetlabs-release-el-7.noarch.rpm
+yum -y localinstall https://www.softwarecollections.org/en/scls/rhscl/v8314/epel-7-x86_64/download/rhscl-v8314-epel-7-x86_64.noarch.rpm
+yum -y localinstall https://www.softwarecollections.org/en/scls/rhscl/ruby193/epel-7-x86_64/download/rhscl-ruby193-epel-7-x86_64.noarch.rpm
+</pre>
+
+Clean <tt>yum db</tt> to avoid depsolving fail.
+<pre>
+yum clean all
+</pre>
+
+Install missing packages with:-
+<pre>
+yum install -y ruby193-rubygem-foreman_setup ruby193-rubygem-foreman_bootdisk genisoimage ipxe-bootimgs
+</pre>
+
+Install katello with:
+<pre>
+yum -y install katello
+</pre>
+
+Run the main installer.
+<pre>
+katello-installer
+</pre>
+
+At this point the <tt>katello-installer</tt> should be available to setup the server. The installation may be customized, to see a list of options:
+<pre>
+katello-installer --help
+</pre>
+
+These may be set as command line options or in the answer file (<tt>/etc/katello-installer/answers.katello-installer.yaml</tt>). Now run the options:
+<pre>
+katello-installer <options>
+</pre>
+
 = Configure =
 
 = Integrate with Foreman =
@@ -30,3 +71,5 @@ If you try to install the dev version ...
 * [https://github.com/Katello/katello-deploy katello-deploy] project on Katello's github account
 * [https://access.redhat.com/blogs/1169563/posts/1177083 Red Hat Satellite and Puppet]
 * [https://access.redhat.com/solutions/367683] - [http://fedoraproject.org/wiki/Projects/Mock Mock]/[https://fedorahosted.org/koji/ Koji] to create RPM
+* [http://www.katello.org/docs/2.0/installation/index.html katello install 2.0]
+* [http://arstechnica.com/civis/viewtopic.php?t=1261807&p=28007787 Katello with Centos]

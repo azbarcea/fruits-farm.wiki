@@ -1,3 +1,28 @@
+== After cloning a new VM ==
+
+* old VM: <tt>katelloSrv</tt>
+* new VM: <tt>katello</tt>
+
+=== Post cloning configuration ===
+
+* Login onto the cloned machine
+* run the command <tt>ifconfig</tt> to see the <tt>MAC address</tt> given by <tt>udev</tt>
+* edit the interface configuration file and modify the the mac address as well as the IP address
+<pre>
+vi /etc/sysconfig/network-scripts/ifcfg-ens3
+</pre>
+* replace the <tt>MAC address</tt> by the one provided by udev
+*  Replace the IP by the appropriate one.
+* Change the hostname: [[CentOS hostname]]
+* edit /etc/hosts and add the mapping between the IP address with FQDN. e.g:
+<pre>
+192.168.2.200  kattelo.farm.net kattelo
+</pre>
+* restart the Network
+<pre>
+# systemctl restart network (CentOS 7)
+# service network restart (CentOS 6)
+</pre>
 
 == Manage Services ==
 

@@ -39,6 +39,22 @@ brw-rw----. 1 root disk 8, 17 Jan 21 13:03 /dev/sdb1
 brw-rw----. 1 root disk 8, 32 Jan 21 13:08 /dev/sdc
 </pre>
 
+Create partition
+<pre>
+# cfdisk /dev/sdc
+# pvcreate /dev/sdc1
+# vgs
+# vgextend centos /dev/sdc1
+# vgs
+# df -h
+# lvextend -L +100G /dev/mapper/centos-root
+# resize2fs /dev/mapper/centos-root
+# df -h
+# vgs
+</pre>
+
+
+
 == Manage Services ==
 
 CentOS7 is using  <tt>systemd</tt>, and not <tt>upstart</tt>!

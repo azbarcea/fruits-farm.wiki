@@ -77,3 +77,4 @@ katello-installer <options>
 * [https://access.redhat.com/documentation/en-US/Red_Hat_Subscription_Management/1/html/Subscription_Asset_Manager_Release_Notes/system_requirements.html Installing Subscription Asset Manager]
 * [http://www.katello.org/docs/user_guide/disconnected/index.html Katello Disconnected Utility]
 * [http://geekblood.com/2014/09/25/katello-2-0-and-puppet/ katello 2.0 and puppet]
+* [http://www.cyberciti.biz/faq/installing-rhel-epel-repo-on-centos-redhat-7-x/ installing RH epel-repo on centos7]

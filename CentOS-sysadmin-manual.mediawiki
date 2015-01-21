@@ -27,6 +27,18 @@ vi /etc/sysconfig/network-scripts/ifcfg-ens3
 # service network restart (CentOS 6)
 </pre>
 
+=== Extend storage ===
+
+Let's see what disks we have:
+<pre>
+brw-rw----. 1 root disk 8,  0 Jan 21 13:03 /dev/sda
+brw-rw----. 1 root disk 8,  1 Jan 21 13:03 /dev/sda1
+brw-rw----. 1 root disk 8,  2 Jan 21 13:03 /dev/sda2
+brw-rw----. 1 root disk 8, 16 Jan 21 13:03 /dev/sdb
+brw-rw----. 1 root disk 8, 17 Jan 21 13:03 /dev/sdb1
+brw-rw----. 1 root disk 8, 32 Jan 21 13:08 /dev/sdc
+</pre>
+
 == Manage Services ==
 
 CentOS7 is using  <tt>systemd</tt>, and not <tt>upstart</tt>!

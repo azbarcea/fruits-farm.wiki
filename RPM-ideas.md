@@ -1,0 +1,2 @@
+* [http://news.sixgun.org/2014/09/17/rpm-4-12-0/ Soft dependencies]. Why? [http://katello-users.1057820.n5.nabble.com/Installation-of-Katello-td4587003.html a->b->c->d->e->a (too many, cyclic, unused). Think about use flags!
+* 

@@ -65,6 +65,16 @@ katello-installer <options>
 
 = Integrate with Foreman =
 
+= Issues =
+
+* Setup network
+* Setup hostname
+* Setup yum.repos.d
+* Disable selinux
+* Disable iptables/firewalldd
+* Solve disk space (<tt>sdb</tt>) not partitioned, not mounted. Redo the <tt>lvm</tt>
+
+
 = References =
 {{Reflist}}
 * [https://fedorahosted.org/katello/wiki/Install Fedora Guide to Install Katello]

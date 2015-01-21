@@ -2,6 +2,8 @@ __TOC__
 
 = Hostname Change =
 
+== CentOS 7 ==
+
 <pre>
 # hostnamectl status
 (...)
@@ -24,6 +26,12 @@ Check the host name again (Close the session and open new session using putty or
             Kernel: Linux 3.10.0-123.13.2.el7.x86_64
       Architecture: x86_64
 
+</pre>
+
+== CentOS 6 ==
+
+<pre>
+ vi /etc/sysconfig/network  (Centos 6)
 </pre>
 
 = References =

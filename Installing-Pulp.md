@@ -1,3 +1,16 @@
+=== Supported Media Types ===
+* distribution
+* drpm
+* erratum
+* package_group
+* package_category
+* package_environment
+* rpm
+* srpm
+* yum_repo_metadata_file
+* iso
+* puppet_module
+
 <pre>
 [root@pulp ~]# pulp-admin server types
 +----------------------------------------------------------------------+

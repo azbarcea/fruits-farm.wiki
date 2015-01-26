@@ -1,6 +1,18 @@
 = Install =
 == 2.5.2 on CentOS 7 ==
 
+Install from group ..
+<pre>
+yum groupinstall "Pulp Server and Qpid Client Packages" "Pulp Server" "Pulp Admin" "Pulp Nodes Parent"
+</pre>
+
+== Logging ==
+
+<pre>
+journalctl -xe SYSLOG_IDENTIFIER=pulp + SYSLOG_IDENTIFIR=celery + SYSLOG_IDENTIFIER=httpd + SYSLOG_IDENTIFIER=celery + SYSLOG_IDENTIFIE=resource_manager + SYSLOG_IDENTIFIER=workers
+</pre>
+
+----
 Clear everything
 <pre>
 for s in {goferd,pulp_celerybeat,pulp_resource_manager,pulp_workers,httpd}; do sudo systemctl stop $s; done;

@@ -1,6 +1,11 @@
 = Install =
 == 2.5.2 on CentOS 7 ==
 
+Install mongo:
+<pre>
+yum install mongodb mongodb-server
+</pre>
+
 Install from group ..
 <pre>
 yum groupinstall "Pulp Server and Qpid Client Packages" "Pulp Server" "Pulp Admin" "Pulp Nodes Parent"

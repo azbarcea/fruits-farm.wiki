@@ -3,4 +3,5 @@ pvcreate /dev/sda1
 vgextend vg00 /dev/sda1
 lvextend -L +120G /dev/mapper/vg00-var
 resize2fs /dev/mapper/vg00-var
+df -h
 </pre>

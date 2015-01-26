@@ -1,3 +1,13 @@
+= Install =
+== 2.5.2 on CentOS 7 ==
+
+Clear everything
+<pre>
+for s in {goferd,pulp_celerybeat,pulp_resource_manager,pulp_workers,httpd}; do sudo systemctl stop $s; done;
+</pre>
+
+= Other =
+
 === Supported Media Types ===
 * distribution
 * drpm

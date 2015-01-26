@@ -6,9 +6,12 @@ Install mongo:
 yum install mongodb mongodb-server
 </pre>
 
+Comment from /etc/mongod.conf last 2 lines related to SSL.
+
 Install from group ..
 <pre>
 yum groupinstall "Pulp Server and Qpid Client Packages" "Pulp Server" "Pulp Admin" "Pulp Nodes Parent"
+yum install qpid-tools
 </pre>
 
 == Logging ==

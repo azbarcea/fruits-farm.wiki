@@ -14,6 +14,14 @@ yum groupinstall "Pulp Server and Qpid Client Packages" "Pulp Server" "Pulp Admi
 yum install qpid-tools
 </pre>
 
+Don't forget about rpm-plugins, rpm-plugin-extensions
+
+configure:
+<pre>
+/etc/pulp/server/plugins.conf.d/yum_importer.json
+/etc/pulp/server/plugins.conf.d/iso_importer.json
+</pre>
+
 == Logging ==
 
 <pre>

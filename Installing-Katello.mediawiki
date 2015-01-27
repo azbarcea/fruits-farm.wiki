@@ -63,6 +63,9 @@ katello-installer <options>
 
 = Configure =
 
+What do you want to configure? http://projects.theforeman.org/projects/foreman/wiki/Howtos
+
+
 = Integrate with Foreman =
 
 = Issues =

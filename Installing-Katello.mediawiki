@@ -73,7 +73,8 @@ katello-installer <options>
 * Disable selinux
 * Disable iptables/firewalldd
 * Solve disk space (<tt>sdb</tt>) not partitioned, not mounted. Redo the <tt>lvm</tt>
-
+* [http://linux.die.net/man/8/ipmievd <tt>ipmievd.service</tt>] - Monitoring the health of numerous servers can be a challenging and time consuming task.
+* 
 
 = References =
 {{Reflist}}

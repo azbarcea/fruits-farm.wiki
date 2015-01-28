@@ -1,0 +1,2 @@
+= References =
+* [http://ryandlane.com/blog/2014/08/04/moving-away-from-puppet-saltstack-or-ansible moving away from puppet: '''saltstack''' or ansible]

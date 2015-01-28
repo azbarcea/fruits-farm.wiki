@@ -21,22 +21,18 @@ yum -y install httpd
 </pre>
 
 <pre "brush:xml">
- * mount the installation DVD for centos 7 on /mnt/media and copy the content into
-         /var/www/html/centos/6.6/os/x86_64/
-   mount /dev/sr0 /mnt/media  or
+ * mount the installation DVD for centos 7 on /mnt/media and copy the content 
+   mount /dev/sr0 /mnt/media  
    cd /mnt/media
    cp -rv * /var/www/html/centos/7/os/x86_64/
- * same thing for centos 6.6
-   mount /dev/sr0 /mnt/media  or
-   cd /mnt/media
-   cp -rv * /var/www/html/centos/7/os/x86_64/
-</pre>
+ * umount the first DVD and do the same thing for centos 6.6
+ </pre>
   
- * Install the package createrepo if not installed and the run the following commands:
+<pre "brush:xml">
+ * Install the package createrepo (if not installed) and then run :
       createrepo /var/www/html/centos/7/os/x86_64/
       createrepo /var/www/html/centos/6.6/os/x86_64/
-      
- 
+  </pre>
     
 
   

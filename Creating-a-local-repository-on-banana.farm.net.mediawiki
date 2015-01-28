@@ -12,6 +12,7 @@ yum -y install httpd
   ErrorLog /var/log/banana_httpd_error.log
   CustomLog /var/log/banana_httpd.log combined
 </VirtualHost>
+ 
 </pre>
 <pre class="brush:xml">
  * Create a sub directory for each OS inside the document root

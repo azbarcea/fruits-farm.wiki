@@ -13,10 +13,12 @@ yum -y install httpd
   CustomLog /var/log/banana_httpd.log combined
 </VirtualHost>
 </pre>
+<pre class="brush:xml">
  * Create a sub directory for each OS inside the document root
   cd /var/www/html
   mkdir -p centos/7/os/x86_64/
   mkdir -p centos/6.6/os/x86_64/
+<pre>
  * mount the installation DVD for centos 7 on /mnt/media and copy the content into
          /var/www/html/centos/6.6/os/x86_64/
    mount /dev/sr0 /mnt/media  or

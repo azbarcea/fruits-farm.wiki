@@ -43,10 +43,7 @@ yum -y install httpd
 *open the port 80 on the firewall 
 firewall-cmd --zone=public --add-port=80/tcp --permanent
 firewall-cmd --reload 
-
-
-
-<pre>
+</pre>
     
 
   

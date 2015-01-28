@@ -34,6 +34,19 @@ yum -y install httpd
    createrepo /var/www/html/centos/7/os/x86_64/
    createrepo /var/www/html/centos/6.6/os/x86_64/
   </pre>
+
+<pre "brush:xml">
+*enable the httpd service
+ systemctl enable httpd
+ systemctl start httpd
+
+*open the port 80 on the firewall 
+firewall-cmd --zone=public --add-port=80/tcp --permanent
+firewall-cmd --reload 
+
+
+
+<pre>
     
 
   

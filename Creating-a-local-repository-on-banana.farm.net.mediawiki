@@ -1,0 +1,26 @@
+* install httpd *
+<pre>
+yum -y install httpd
+</pre>
+* Configure a virtual host * 
+  edit the file /etc/httpd/conf/httpd.conf and add the following block
+<pre class="brush:xml">
+<VirtualHost *:80>
+  ServerName banana.farm.net
+  ServerAlias farm.net
+  DocumentRoot /var/www/html
+  ErrorLog /var/log/banana_httpd_error.log
+  CustomLog /var/log/banana_httpd.log combined
+</VirtualHost>
+</pre>
+ * Create a sub directory for each OS inside the document root
+  cd /var/www/html
+  mkdir -p centos/7/os/x86_64/
+  mkdir -p centos/6.6/os/x86_64/
+ * mount the installation DVD for 7 on /mnt/media and the copy the content into /var/www/html/centos/6.6/os/x86_64/
+   mount /dev/sr0 /mnt/media 
+   cd /mnt/media
+   cp -rv * /var/www/html/centos/6.6/os/x86_64/
+
+
+  

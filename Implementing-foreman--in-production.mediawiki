@@ -62,7 +62,7 @@ Yum repository configuration (local and remote)
 * Creating custom yum repository
 * Package installation using yum
 * Rollback installation using yum history	  
-       
+
 == Host monitoring with foreman ==
 
 * Audit a host

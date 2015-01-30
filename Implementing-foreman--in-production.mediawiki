@@ -1,0 +1,27 @@
+* Creating  an operating system
+* Creating a kickstart profiles
+** Kickstart default
+** Kickstart default pxe
+** Kickstart default finish
+* Creating a partition table for the host provisioning
+* Creating an installation media
+** remote repository
+** local repository
+* What is an host group ?
+** Creating an host group
+** Defining several environment by host group.
+* Configuring a compute resource
+** Adding a compute resource
+** Configuring a compute profiles
+* Configuring Domains and subnet
+* Host provisioning
+** Baremetal provisioning
+** VM provisioning
+* Puppet Configuration
+** Creating puppet environment
+** Installing puppet modules/Importing Puppet Classes
+** Configuring puppet groups
+* Smart proxy configuration
+** Integrating DHCP and DNS
+* Host provisioning post configuration using puppet
+

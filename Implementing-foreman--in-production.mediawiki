@@ -25,6 +25,8 @@
 ** Integrating DHCP and DNS
 * Host provisioning post configuration using puppet
 
+
+[[File:http://projects.theforeman.org/attachments/download/192/foreman_architecture.png]]
 ----
 
 Presentation : Provisioning lifecycle

@@ -12,13 +12,8 @@ Let’s start with the meaning of “complete lifecycle management tool”. A co
 * The installation and configuration of further software packages as well as the configuration of users,groups,network and storage.
 * Updating machines (what we commonly called patches), and Managing server configuration  and finally the monitoring over the entire lifespan.
 
-= What type of issue the Life-cycle management tool is trying to solve ? =
-The life management should be able to provision and manage sufficiently a machine throughout the network dependently its location, it should be able also to deploy new application automatically and remotely. 
-With the integration of the configuration management tool, switching application from one computer 
-to another becomes more easy than before. A failed system can be redeploy easily and fast. This feature is often available from the dashboard with button "rebuild the machine".
+= Main features =
 
-<pre>
-Main features 
 The key feature of the life-cycle management tool is to be able to automate all the kickstart processes, from generating the kickstart configuration file to the full installation of the machine. Some common configuration files can be kept centralized, so that they can easily be applied to machines to different environments. 
 If after installation of new module, you face a failure, it should be able to rollback easily.
 life-cycle management can also be used to deploy the same set of software to different machines.

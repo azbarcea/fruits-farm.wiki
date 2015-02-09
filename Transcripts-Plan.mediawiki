@@ -1,0 +1,20 @@
+= What do we want to present ? =
+
+== What do we want to show ? ==
+
+* Identify steps, tools, processes & procedures for OS provisioning, Linux product packaging, and Linux product installation and Linux image installation.
+
+== OS Lifecycle ==
+
+<tt>(diagram)</tt>
+
+Are there major issue from moving from HPUX to Linux?
+
+= FAQ =
+
+== Why presenting Foreman ==
+
+Because '''Foreman''' is a tool responsible for OS Provisioning and ''lifecycle management''. It is a component of the '''RH Satellite 6'''.
+
+== Why use Satellite 6 ==
+

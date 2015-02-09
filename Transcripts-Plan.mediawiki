@@ -9,6 +9,32 @@
 <tt>(diagram)</tt>
 
 Are there major issue from moving from HPUX to Linux?
+* OS Installation (kickstart)
+* OS Updates (patch - migration)
+* Application Updates (migration)
+* Configuration Management (migration)
+
+{|+
+| 
+| HPUX
+| Linux
+|-
+| OS Installation
+| HPUX Ignite (ignite)
+| Satellite - Foreman (kickstart)
+|-
+| OS Updates
+| ?
+| yum
+|-
+| Application Updates
+| ?
+| yum
+|-
+| Configuration Management*
+| CIPLTDATA (*-limited)
+| Satellite - Puppet
+|} 
 
 = FAQ =
 

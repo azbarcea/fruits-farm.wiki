@@ -1,16 +1,18 @@
 <pre>
 The purpose of this presentation is to show how to use foreman to provision machine. 
-The firt part of this presentation consists of presenting foreman, what foreman can do and the second part will follow with a small demo on configuring foreman
-and provisioning machine using foreman
+The first part of this presentation consists of presenting foreman, what foreman can do and the second part will follow with a small demo on configuring foreman and provisioning machine using foreman
+</pre>
 
-Foreman is a complete lifecycle management tool for physical and virtual servers. Foreman is essentially use for provisioning, configuration 
-management and monitoring.
+<pre>
+Foreman is a complete life-cycle management tool for physical and virtual servers. Foreman is essentially use for provisioning, configuration management and monitoring.
+</pre>
 
+<pre>
 Let’s start with the meaning of “complete lifecycle management tool”. A complete lifecycle of a machine consists of the following steps:
-The installation of an operatiing system.
-The installation and configuration of further software packages as well as the configuration of users,groups,network and storage
-Updating machines (what we commonly called patches), and Managing server configuration 
-and finally the monitoring over the entire lifespan.
+** The installation of an operating system.
+** The installation and configuration of further software packages as well as the configuration of users,groups,network and storage.
+** Updating machines (what we commonly called patches), and Managing server configuration  and finally the monitoring over the entire lifespan.
+</pre>
 
 What type of issue the Lifecycle management tool is trying to solve
 

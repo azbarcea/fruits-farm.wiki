@@ -14,24 +14,23 @@ Let’s start with the meaning of “complete lifecycle management tool”. A co
 ** Updating machines (what we commonly called patches), and Managing server configuration  and finally the monitoring over the entire lifespan.
 </pre>
 
-What type of issue the Lifecycle management tool is trying to solve
+<pre>
+What type of issue the Life-cycle management tool is trying to solve ?
+The life management should be able to provision and manage sufficiently a machine throughout the network dependently its location, it should be able also to deploy new application automatically and remotely. 
+With the integration of the configuration management tool, switching application from one computer 
+to another becomes more easy than before. A failed system can be redeploy easily and fast. This feature is often available from the dashboard with button "rebuild the machine".
+</pre>
 
-The life management should be able to provision and manage effeciently a machine throughout the network indepently from his location, it should be able
-also to deploy new application automatically and remotely. With the integration of the management tool, switching application from one computer 
-to an other becomes more easy than before. A failed system can be redeploy easily and fast. This feature si often available from the dashboard with button 
-so called "rebuild the machine" and so on.
-
-Main features of the management
-
-The key feature of the lifecycle management tool is to be able to automate all the kickstart process, from generating the kickstart configuration file 
-to the full installation of the machine. Some common configuration files can be kept centralized, so that they can easily be applied to machines in different 
-environment. If after installation of new module or new patch and thing doesn't work well, it should be able to rollback easily.
-lifecycle management help also deploy the same set of softawres to diferent machines easily.
-
+<pre>
+Main features 
+The key feature of the life-cycle management tool is to be able to automate all the kickstart processes, from generating the kickstart configuration file to the full installation of the machine. Some common configuration files can be kept centralized, so that they can easily be applied to machines to different environments. 
+If after installation of new module, you face a failure, it should be able to rollback easily.
+life-cycle management can also be used to deploy the same set of software to different machines.
+</pre>
+<pre>
 What foreman can do ?
-
-Discover, provision and upgrade your entire bare-metal infrastructure. To discover a machine foreman just need to know the mac address of the machine. If
-The machine is connected to the network, foreman should be able to install and confgure the machine throughout the network.
+Discover, provision and upgrade your entire bare-metal infrastructure. To discover a machine foreman just need to know the mac address of the machine. If The machine is connected to the network, foreman should be able to install and configure the machine throughout the network.
+</pre>
 
 Foreman can also deploy an manage instance on private cloud like amazone ami and openstack. 
 Foreman allow you to manage machines in bulk based on common caracteristics, environment and so on.. regardless of the location

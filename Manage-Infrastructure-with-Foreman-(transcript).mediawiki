@@ -14,16 +14,16 @@ Let’s start with the meaning of “complete lifecycle management tool”. A co
 
 = Main features =
 
-The key feature of the life-cycle management tool is to be able to automate all the kickstart processes, from generating the kickstart configuration file to the full installation of the machine. Some common configuration files can be kept centralized, so that they can easily be applied to machines to different environments. 
+The key feature of the life-cycle management tool is to be able to automate all the kickstart processes, from generating the kickstart configuration file to the full installation of the machine. Some common configuration files can be kept centralized, so that they can easily be applied to machines. 
 If after installation of new module, you face a failure, it should be able to rollback easily.
 life-cycle management can also be used to deploy the same set of software to different machines.
 
 = What foreman can do ? =
 Discover, provision and upgrade your entire bare-metal infrastructure. To discover a machine foreman just need to know the mac address of the machine. If The machine is connected to the network, foreman should be able to install and configure the machine throughout the network.
 
-Foreman can also deploy an manage instance on private cloud like amazone ami and openstack.
+Foreman can also deploy and manage instances on private cloud like amazon EC2 and Openstack.
 
-Foreman allow you to manage machines in bulk based on common caracteristics, environment and so on.. regardless of the location
+Foreman allow you to manage machines in bulk based on common characteristics, environment and so on.. regardless of the location
 
 Foreman can collect facts from machine running puppet agent and report it on the dashboard, it will tell you what had changed on your system, what packages
 or classes have been applied and so on. In other word foreman will report what going on on your system. Foreman also collects a bunch statistics on your entire

@@ -36,6 +36,21 @@ Are there major issue from moving from HPUX to Linux?
 | Satellite - Puppet
 |}
 
+== What things did we take into consideration when analyzing ? ==
+
+* Scalability ([http://en.wikipedia.org/wiki/Scalability#Measures more])
+* Quickly deploy changes in a large scale - tools that minimize human effort.
+* Standard - adopt standard tools, processes in the industry
+* Flexibility
+
+== What tools we have selected ==
+
+* VM Provisioning - Foreman
+* OS Provision - Foreman
+* Config. Mng. - Puppet
+* 
+
+
 = Why Satellite =
 
 It is a '''standard tool''' to manage RH Enterprise Linux.
@@ -43,13 +58,6 @@ It is a '''standard tool''' to manage RH Enterprise Linux.
 <pre>
 Red Hat Satellite server is an easy-to-use, advanced life-cycle management platform for your Red Hat Enterprise Linux infrastructure. Providing the tools to efficiently deploy, update, monitor, and manage systems, Red Hat Satellite helps reduce repetitive and time-consuming tasks.
 </pre>
-
-== What things did we take into consideration when analyzing ? ==
-
-* Scalability ([http://en.wikipedia.org/wiki/Scalability#Measures more])
-* Quickly deploy changes in a large scale - tools that minimize human effort.
-* Standard - adopt standard tools, processes in the industry
-* Flexibility
 
 = FAQ =
 
@@ -59,3 +67,6 @@ Because '''Foreman''' is a tool responsible for OS Provisioning and ''lifecycle 
 
 == Why use Satellite 6 ==
 
+= References =
+
+* [https://blog.codecentric.de/en/2014/04/foreman-complete-lifecycle-management-tool/ Foreman Complete lifecycle management-tool]

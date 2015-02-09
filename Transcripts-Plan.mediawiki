@@ -34,7 +34,23 @@ Are there major issue from moving from HPUX to Linux?
 | Configuration Management
 | CIPLTDATA (*-limited)
 | Satellite - Puppet
-|} 
+|}
+
+= Why Satellite =
+
+It is a '''standard tool''' to manage RH Enterprise Linux.
+
+<pre>
+Red Hat Satellite server is an easy-to-use, advanced life-cycle management platform for your Red Hat Enterprise Linux infrastructure. Providing the tools to efficiently deploy, update, monitor, and manage systems, Red Hat Satellite helps reduce repetitive and time-consuming tasks.
+</pre>
+
+== What things did we take into consideration when analyzing ? ==
+
+* Scalability ([http://en.wikipedia.org/wiki/Scalability#Measures more])
+* Tools that minimize human effort.
+* Standard - adopt standard tools, processes in the industry
+** be flexible
+** open to change
 
 = FAQ =
 

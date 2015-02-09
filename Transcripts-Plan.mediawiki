@@ -42,6 +42,13 @@ Are there major issue from moving from HPUX to Linux?
 | Satellite - Puppet
 |}
 
+== Notes ==
+
+* Operability aspects
+* Audience
+* Security
+* FAQ, have a section of them, and let each team answer the questions
+
 = RH Satellite =
 
 RH Satellite is the standard tool for for OS lifecycle management. 

@@ -1,3 +1,9 @@
+= Assumption =
+
+* We are using RH linux
+* OS Provisioning/OS Installation
+* 
+
 = What do we want to present ? =
 
 == What do we want to show ? ==
@@ -36,12 +42,18 @@ Are there major issue from moving from HPUX to Linux?
 | Satellite - Puppet
 |}
 
+= RH Satellite =
+
+RH Satellite is the standard tool for for OS lifecycle management. 
+
+<tt>(diagram)<tt>
+
 == What things did we take into consideration when analyzing ? ==
 
 * Scalability ([http://en.wikipedia.org/wiki/Scalability#Measures more])
 * Quickly deploy changes in a large scale - tools that minimize human effort.
 * Standard - adopt standard tools, processes in the industry
-* Flexibility
+* Flexibility - change your <tt>distro</tt> easy. 
 
 == What tools we have selected ==
 

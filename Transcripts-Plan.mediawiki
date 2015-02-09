@@ -47,10 +47,9 @@ Red Hat Satellite server is an easy-to-use, advanced life-cycle management platf
 == What things did we take into consideration when analyzing ? ==
 
 * Scalability ([http://en.wikipedia.org/wiki/Scalability#Measures more])
-* Tools that minimize human effort.
+* Quickly deploy changes in a large scale - tools that minimize human effort.
 * Standard - adopt standard tools, processes in the industry
-** be flexible
-** open to change
+* Flexibility
 
 = FAQ =
 

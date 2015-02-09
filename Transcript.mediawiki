@@ -1,0 +1,53 @@
+__TOC__
+
+= Introduction =
+
+== Scope/Audience ==
+
+== References ==
+
+= Executive =
+
+= System Definition =
+
+== High Level Requirements ==
+
+== External User Requirements ==
+
+== Function User Requirements ==
+
+== System Requirements ==
+
+= Approach =
+
+= Proposed Solution =
+
+== Production Installation ==
+
+=== Environment ===
+
+=== Constraints and Assumptions ===
+
+=== Open Issues ===
+
+=== Packaging/Phasing ===
+
+=== Design Description ===
+
+=== Impacts ===
+
+=== Risks ===
+
+=== Cost Estimates ===
+
+=== Schedules ===
+
+<tt>out of scope</tt>
+
+=== Alternate Solution ===
+
+== Next Steps ==
+
+== Appendices ==
+
+List of referred documents:  

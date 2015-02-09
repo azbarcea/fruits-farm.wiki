@@ -31,7 +31,7 @@ Are there major issue from moving from HPUX to Linux?
 | ?
 | yum
 |-
-| Configuration Management*
+| Configuration Management
 | CIPLTDATA (*-limited)
 | Satellite - Puppet
 |} 

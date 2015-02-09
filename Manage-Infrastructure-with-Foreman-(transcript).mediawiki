@@ -1,7 +1,9 @@
 __TOC__
 
-The purpose of this presentation is to show how to use foreman to provision machine. 
-The first part of this presentation consists of presenting foreman, what foreman can do and the second part will follow with a small demo on configuring foreman and provisioning machine using foreman
+= Scope =
+The purpose of this presentation is to show how to use foreman to provision machine.
+
+The first part of this presentation consists of presenting '''foreman''', what can it do, and the second part will follow with a small demo on configuring ''foreman'', and provisioning machine.
 
 Foreman is a complete life-cycle management tool for physical and virtual servers. Foreman is essentially use for provisioning, configuration management and monitoring.
 

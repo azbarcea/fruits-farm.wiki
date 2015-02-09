@@ -6,7 +6,9 @@ __TOC__
 
 == References ==
 * [https://access.redhat.com/documentation/en-US/Red_Hat_Satellite/6.0/index.html RedHat Satellite 6.0]
-** [ API Guide]
+** [https://access.redhat.com/site/documentation/en-US/Red_Hat_Satellite/6.0/html-single/API_Guide/index.html API Guide]
+** 
+
 
 = Executive =
 

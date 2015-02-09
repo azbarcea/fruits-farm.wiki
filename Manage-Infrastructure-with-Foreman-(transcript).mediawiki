@@ -25,16 +25,8 @@ Foreman can also deploy and manage instances on private cloud like amazon EC2 an
 
 Foreman allow you to manage machines in bulk based on common characteristics, environment and so on.. regardless of the location
 
-Foreman can collect facts from machine running puppet agent and report it on the dashboard, it will tell you what had changed on your system, what packages
-or classes have been applied and so on. In other word foreman will report what going on on your system. Foreman also collects a bunch statistics on your entire
-environment and give you an overview of it on the dashboard like the total number of machines in error state, hosts out of sync an so on
+Foreman can collect facts from machine running puppet agent and report it on the dashboard, it will tell you what had changed on your system, which packages or classes have been applied and so on. In other word foreman will report what going on on your system. Foreman also collects a bunch statistics on your entire environment and give you an overview of it on the dashboard like the total number of machines in error state, hosts out of sync an so on
 
 == Foreman architecture ==
-What you are seeing is a kind of overview of foreman architecture.  A Foreman installation contains a central foreman instance that is responsible for providing the Web based GUI, 
-node configurations, initial host configuration files, etc. In order to fully support unattended installation, you need to configure the smart proxy. 
-The smart proxy allows foreman to manage remote services like DNS, DHCP, TFTP and the puppet master. Configuring smart proxy to manage the DNS will automatically add DNS entry 
-for the new host automatically, managing DHCP through smart proxy is very usefull, the smart proxy is capable of checking which IPs have laready been used and automatically the
-first available IP adress and so on. foreman can easily deploy on hypervisor like vmware, ovirt, libvirt and also on the cloud. To keep track of all machines, foreman 
-store everything in database (Postgresql). Foreman collects facts and statistics from different machines running puppet agents and them in form of report on the dashborard,
-
-And the smart proxy is generally installed with foreman at the same time, the only thing you need to do is to configure it.
+What you are seeing is a kind of overview of foreman architecture.  A Foreman installation contains a central foreman instance that is responsible for providing the Web based GUI, node configurations, initial host configuration files, etc. In order to fully support unattended installation, you need to configure the smart proxy. The smart proxy allows foreman to manage remote services like DNS, DHCP, TFTP and the puppet master. Configuring smart proxy to manage the DNS will automatically add DNS entry for the new host, managing DHCP through smart proxy is very useful, the smart proxy is capable of checking which IPs have already been used and automatically assign the first available IP address to the new host. foreman can easily deploy on hypervisor like vmware, ovirt, libvirt and also on the cloud. To keep track of all machines, foreman store everything in database (Postgresql). Foreman collects facts and statistics from different machines running puppet agents and send them as  report on the dashboard.
+The smart proxy is usually installed at the same time with foreman at the same time, the only thing you need to do is to configure it.

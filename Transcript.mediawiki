@@ -73,3 +73,5 @@ List of referred documents:
 = References =
 
 {{Reflist}}
+
+<references/>

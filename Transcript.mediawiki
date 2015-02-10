@@ -31,6 +31,13 @@ __TOC__
 
 = Approach =
 
+We took a look at the core OS features. Tools to automate tasks had to come with the following architecture:
+
+<tt>(diagram)</tt>
+
+* API/ CLI / WebUI
+* Product
+
 = Proposed Solution =
 
 == Production Installation ==

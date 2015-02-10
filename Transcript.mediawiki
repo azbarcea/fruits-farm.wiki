@@ -2,11 +2,31 @@ __TOC__
 
 = Introduction =
 
+The '''core Operating System''' is the Linux Kernel. 
+
 == Scope/Audience ==
+
+# Run an installation
+# Virtualized and Physical
+# Installation media: DVD, USB, PXE
+# Tools that let us know about hardware and file system
+# Pseudo file systems, what are they, are they contagious?
+# <tt>hwinfo</tt>, <tt>lspci</tt>, <tt>lsusb</tt>
+# Boot loader and runlevels ... RHEL is using grub. Is this relevant?
+# creating packages
+# distribute packages
+## yum repository
+# package management
+## Installing/Removing packages
+# File system is similar to UNIX, but other filesystem is used ... xfs on RHEL 7, ext4 on RHEL 6
+# <tt>swap</tt>, <tt>mount</tt>/<tt>unmount</tt>, ACLs is similar to UNIX.
+
 
 * We will not cover OS features like cgroups, SELinux, features not available in HPUX. However many of these open opportunities for <tt>security</tt>, <tt>automation</tt> etc
 
 === Limitations ===
+
+* We are not comparing UNIX vs Linux.
 
 * We are not doing a capacity plan <ref name="capacity-plan">Capacity Plan - defined by ITIL ([http://wiki.en.it-processmaps.com/index.php/Checklist_Capacity_Plan more])</ref>
 
@@ -23,6 +43,19 @@ __TOC__
 
 * DevOps approach to manage installations and migrations.
 * Manage all machines configuration from 1 central location
+
+{|+
+|
+| Linux
+| HP-UX
+|-
+| unattended installation
+| yes
+| not
+| (fallback) CD/DVD/USB
+| yes
+| yes
+|}
 
 == External User Requirements ==
 
@@ -49,7 +82,11 @@ We took a look at the core OS features. Tools to automate tasks had to come with
 
 === Constraints and Assumptions ===
 
+The <tt>distro</tt><ref name="distro">Linux Distribution</ref> chosen is '''Red Hat Enterprise Linux'''(RHEL).
+
 Default '''package manager'''<ref name="package-management">Package Manager - [http://en.wikipedia.org/wiki/Package_manager wiki definition]</ref> on <tt>RHEL</tt> (and RH based distros) is '''yum'''<ref name="yum"><tt>yum</tt> package manager - [http://en.wikipedia.org/wiki/Yellowdog_Updater,_Modified wiki ref]. ''SD-UX'' (the <tt>swlist</tt>, <tt>swinstall</tt>, <tt>swcopy</tt> etc., series of commands) is the ''HP-UX'' equivalent</ref>
+
+
 
 ==== Summary ====
 
@@ -136,6 +173,8 @@ Puppet vs Chef vs Ansible vs Salt ...
 === Risks ===
 
 === Cost Estimates ===
+
+The components that get into the the RHEL are ''Open Source''. The cost is for the support, and distribution process.
 
 === Schedules ===
 

@@ -26,7 +26,7 @@ __TOC__
 
 == Function User Requirements ==
 
-* Deploy configuration changes as part of '''configuration management <ref name="ITIL">some text</ref> or associate with kickstart process.
+* Deploy configuration changes as part of '''configuration management''' <ref name="ITIL">'''Operating System Configuration Management''' - definined by the ITIL ([http://en.wikipedia.org/wiki/Configuration_management#Operating_System_configuration_management wiki])</ref> or associate with kickstart process <ref name="ITIL" />.
 
 == System Requirements ==
 

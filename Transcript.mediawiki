@@ -4,6 +4,9 @@ __TOC__
 
 == Scope/Audience ==
 
+* We will not cover OS features like cgroups, SELinux, features not available in HPUX. However many of these open opportunities for <tt>security</tt>, <tt>automation</tt> etc
+
+=== Limitations ===
 == References ==
 * [https://access.redhat.com/documentation/en-US/Red_Hat_Satellite/6.0/index.html RedHat Satellite 6.0]
 ** [https://access.redhat.com/site/documentation/en-US/Red_Hat_Satellite/6.0/html-single/API_Guide/index.html API Guide]
@@ -16,9 +19,14 @@ __TOC__
 
 == High Level Requirements ==
 
+* DevOps approach to manage installations and migrations.
+* Manage all machines configuration from 1 central location
+
 == External User Requirements ==
 
 == Function User Requirements ==
+
+* Deploy configuration changes as part of '''configuration management <ref name="ITIL#conf-mng"></ref> or associate with kickstart process.
 
 == System Requirements ==
 
@@ -52,6 +60,16 @@ __TOC__
 
 == Next Steps ==
 
+Satellite 6 features out-of-scope:
+
+Scenarios not covered:
+* Disaster recovery
+* 
+
 == Appendices ==
 
 List of referred documents:  
+
+= References =
+
+{{Reflist}}

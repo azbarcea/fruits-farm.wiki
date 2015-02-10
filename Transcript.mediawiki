@@ -45,6 +45,18 @@ __TOC__
 
 === Design Description ===
 
+==== RH Satellite 6 ====
+
+===== Core Capabilities =====
+
+* Provision 10s - 10K+ systems
+* DevOps Configuration Management
+* Automated Software Distribution
+* Refined Lifecycle Management
+* Customizable Dashboards
+* Drift Management
+* Deploy on VMWare, RHEV, OpenStack, EC2, Rackspace
+
 === Impacts ===
 
 === Risks ===

@@ -81,6 +81,12 @@ see <tt>diagram</tt>
 * Drift Management
 * Deploy on VMWare, RHEV, OpenStack, EC2, Rackspace
 
+====== Foreman ======
+
+About foreman and unattended installation, please follow the <ref name="foreman-ppt">see attached document <tt>.ppt</tt></ref>
+
+Kickstart process is described as follows: [https://blog.codecentric.de/wp-content/blogs.dir/2/files/2014/04/Foreman-boot-sequence.png Foreman boot sequence]
+
 ===== Configuration Management with Puppet =====
 
 Reference: [http://www.slideshare.net/MichaelLessard/satellite6-puppet]#slide_16

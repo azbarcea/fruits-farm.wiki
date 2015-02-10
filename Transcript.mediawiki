@@ -7,6 +7,9 @@ __TOC__
 * We will not cover OS features like cgroups, SELinux, features not available in HPUX. However many of these open opportunities for <tt>security</tt>, <tt>automation</tt> etc
 
 === Limitations ===
+
+* We are not doing a capacity plan <ref name="capacity-plan">Capacity Plan - defined by ITIL ([http://wiki.en.it-processmaps.com/index.php/Checklist_Capacity_Plan more])
+
 == References ==
 * [https://access.redhat.com/documentation/en-US/Red_Hat_Satellite/6.0/index.html RedHat Satellite 6.0]
 ** [https://access.redhat.com/site/documentation/en-US/Red_Hat_Satellite/6.0/html-single/API_Guide/index.html API Guide]

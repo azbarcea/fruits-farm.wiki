@@ -26,7 +26,7 @@ __TOC__
 
 == Function User Requirements ==
 
-* Deploy configuration changes as part of '''configuration management <ref name="ITIL#conf-mng"></ref> or associate with kickstart process.
+* Deploy configuration changes as part of '''configuration management <ref name="ITIL">some text</ref> or associate with kickstart process.
 
 == System Requirements ==
 

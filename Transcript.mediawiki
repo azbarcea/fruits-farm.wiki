@@ -8,7 +8,7 @@ __TOC__
 
 === Limitations ===
 
-* We are not doing a capacity plan <ref name="capacity-plan">Capacity Plan - defined by ITIL ([http://wiki.en.it-processmaps.com/index.php/Checklist_Capacity_Plan more])
+* We are not doing a capacity plan <ref name="capacity-plan">Capacity Plan - defined by ITIL ([http://wiki.en.it-processmaps.com/index.php/Checklist_Capacity_Plan more])</ref>
 
 == References ==
 * [https://access.redhat.com/documentation/en-US/Red_Hat_Satellite/6.0/index.html RedHat Satellite 6.0]
@@ -48,6 +48,8 @@ We took a look at the core OS features. Tools to automate tasks had to come with
 === Environment ===
 
 === Constraints and Assumptions ===
+
+Default '''package manager'''<ref name="package-management">Package Manager - [http://en.wikipedia.org/wiki/Package_manager wiki definition]</ref> on <tt>RHEL</tt> (and RH based distros) is '''YUM'''<ref name="yum"><tt>yum</tt> package manager - [http://en.wikipedia.org/wiki/Yellowdog_Updater,_Modified wiki ref]</ref>
 
 === Open Issues ===
 

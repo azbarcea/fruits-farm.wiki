@@ -51,6 +51,22 @@ We took a look at the core OS features. Tools to automate tasks had to come with
 
 Default '''package manager'''<ref name="package-management">Package Manager - [http://en.wikipedia.org/wiki/Package_manager wiki definition]</ref> on <tt>RHEL</tt> (and RH based distros) is '''yum'''<ref name="yum"><tt>yum</tt> package manager - [http://en.wikipedia.org/wiki/Yellowdog_Updater,_Modified wiki ref]. ''SD-UX'' (the <tt>swlist</tt>, <tt>swinstall</tt>, <tt>swcopy</tt> etc., series of commands) is the ''HP-UX'' equivalent</ref>
 
+==== Summary ====
+
+{|+
+|
+| '''Linux'''
+| HP-UX (in Farm)
+|-
+| package management
+| '''yum'''
+| SD-UX
+|-
+| dependency check
+| enforced
+| limited
+|}
+
 === Open Issues ===
 
 === Packaging/Phasing ===

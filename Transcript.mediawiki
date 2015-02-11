@@ -4,6 +4,10 @@ __TOC__
 
 The '''core Operating System''' is the Linux Kernel. 
 
+OS lifecycle management is composed from the same processes:
+
+[[images/os-lifecycle.png]]
+
 == Scope/Audience ==
 
 This PoC intends to exemplify, using '''RHEL''', how:
@@ -26,6 +30,7 @@ This PoC intends to exemplify, using '''RHEL''', how:
 # File system is similar to UNIX, but other filesystem is used ... xfs on RHEL 7, ext4 on RHEL 6
 # <tt>swap</tt>, <tt>mount</tt>/<tt>unmount</tt>, ACLs is similar to UNIX.
 
+* Explain how full life cycle management can be implemented.
 
 * We will not cover OS features like cgroups, SELinux, features not available in HPUX. However many of these open opportunities for <tt>security</tt>, <tt>automation</tt> etc
 

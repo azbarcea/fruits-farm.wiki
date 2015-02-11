@@ -115,19 +115,17 @@ Default '''package manager'''<ref name="package-management">Package Manager - [h
 
 === Design Description ===
 
+Following RHEL 7, RH Satellite 6 is the ''de facto'' tool for '''OS lifecycle management'''.
+
 ==== OS Provisioning and OS Installation ====
 
-OS Provisioning can be done doing:
-* Network Boot
+VM Provisioning is done using standardized ''APIs'', which any cloud provider - private (VMWare vSphere, OpenStack) or public (EC2, GCE, Rackspace) - provides, or [http://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine KVM] (using <tt>libvirt</tt>). 
 
-Unattended network boot using Forman:
+OS provisioning is can take place across bare-metal as well as on other compute resources (VMs) described above.
 
-[[https://blog.codecentric.de/wp-content/blogs.dir/2/files/2014/04/Foreman-boot-sequence.png]]
+The unattended process of VM and OS provisioning, but also bare metal machine is exemplified using the video and presentation attached.
 
 ==== RH Satellite 6 ====
-
-Following RHEL 7+, RH Satellite 6 is the ''de facto'' tool for OS lifecycle management.
-
 
 ===== Architecture =====
 

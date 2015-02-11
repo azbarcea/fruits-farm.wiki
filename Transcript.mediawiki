@@ -211,7 +211,18 @@ Scenarios not covered:
 
 == Appendices ==
 
-=== 
+=== Can DNS, DHCP be managed in a private network? ===
+
+A system can be managed in a private network. Also, it can be configured to work in several networks/subnets.
+
+To move a machine on a different `net` can be done either manually, script, or through ''configuration management''.
+
+
+=== How to Secure DHCP - Foreman Smart Proxy? ===
+
+You may also use ACLs to allow specific user/role to do it. It is possible to disable the feature rebuild the host too. 
+
+For accidental rebuilding, if you're not removing the host from DNS first, you cannot rebuild it.
 
 === FAQ ===
 

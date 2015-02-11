@@ -213,6 +213,9 @@ Scenarios not covered:
 
 === What happens when you re-kickstart on the same hardware with different OS instance ===
 
+=== How is the mirroring handled ===
+
+
 
 === Can DNS, DHCP be managed in a private network? ===
 

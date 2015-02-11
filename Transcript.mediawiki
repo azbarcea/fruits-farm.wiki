@@ -7,9 +7,9 @@ The '''core Operating System''' is the Linux Kernel.
 == Scope/Audience ==
 
 This PoC intends to exemplify, using '''RHEL''', how:
-* an unattended installation is made using <tt>kickstart</tt>;
+* ''OS provisioning'' and an '''unattended installation'';
 * configuration management process;
-* a repository management;
+* package and repository management;
 
 # Run an installation
 # Virtualized and Physical
@@ -114,6 +114,15 @@ Default '''package manager'''<ref name="package-management">Package Manager - [h
 === Packaging/Phasing ===
 
 === Design Description ===
+
+==== OS Provisioning and OS Installation ====
+
+OS Provisioning can be done doing:
+* Network Boot
+
+Unattended network boot using Forman:
+
+[[https://blog.codecentric.de/wp-content/blogs.dir/2/files/2014/04/Foreman-boot-sequence.png]]
 
 ==== RH Satellite 6 ====
 

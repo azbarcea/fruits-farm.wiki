@@ -1,5 +1,7 @@
 __TOC__
 
+
+
 = Scope =
 The purpose of this presentation is to show how to use foreman to provision machine.
 

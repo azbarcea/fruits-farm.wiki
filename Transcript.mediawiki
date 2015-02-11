@@ -211,6 +211,9 @@ Scenarios not covered:
 
 == Appendices ==
 
+=== What happens when you re-kickstart on the same hardware with different OS instance ===
+
+
 === Can DNS, DHCP be managed in a private network? ===
 
 A system can be managed in a private network. Also, it can be configured to work in several networks/subnets.

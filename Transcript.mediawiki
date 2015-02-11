@@ -82,7 +82,7 @@ We took a look at the core OS features. Tools to automate tasks had to come with
 
 === Constraints and Assumptions ===
 
-The <tt>distro</tt><ref name="distro">Linux Distribution</ref> chosen is '''Red Hat Enterprise Linux'''(RHEL).
+The <tt>distro</tt><ref name="distro">A [http://en.wikipedia.org/wiki/Linux_distribution Linux distribution] (often called a '''distro''' for short) is an operating system made as a collection of software based around the Linux kernel and often around a package management system</ref> chosen is '''Red Hat Enterprise Linux'''(RHEL).
 
 Default '''package manager'''<ref name="package-management">Package Manager - [http://en.wikipedia.org/wiki/Package_manager wiki definition]</ref> on <tt>RHEL</tt> (and RH based distros) is '''yum'''<ref name="yum"><tt>yum</tt> package manager - [http://en.wikipedia.org/wiki/Yellowdog_Updater,_Modified wiki ref]. ''SD-UX'' (the <tt>swlist</tt>, <tt>swinstall</tt>, <tt>swcopy</tt> etc., series of commands) is the ''HP-UX'' equivalent</ref>
 

@@ -6,6 +6,11 @@ The '''core Operating System''' is the Linux Kernel.
 
 == Scope/Audience ==
 
+This PoC intends to exemplify, using '''RHEL''', how:
+* an unattended installation is made using <tt>kickstart</tt>;
+* configuration management process;
+* a repository management;
+
 # Run an installation
 # Virtualized and Physical
 # Installation media: DVD, USB, PXE

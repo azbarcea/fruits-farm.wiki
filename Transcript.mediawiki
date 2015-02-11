@@ -146,6 +146,7 @@ see <tt>diagram</tt>
 * AMQP
 
 ===== Core Capabilities =====
+[[Transcripts-Plan]]
 
 * Provision 10s - 10K+ systems
 * DevOps Configuration Management

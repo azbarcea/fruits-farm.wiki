@@ -122,8 +122,7 @@ Default '''package manager'''<ref name="package-management">Package Manager - [h
 
 Following the assumption of RHEL 7 (latest) usage, ''Red Hat'' developed <tt>Satellite 6</tt> for '''OS lifecycle management''', by incorporating the functionality of several open source projects where necessary, instead of re-inventing the wheel itself. These include [http://puppetlabs.com/ Puppet] for configuration management; [http://theforeman.org/ Foreman], the [http://www.pulpproject.org/ Pulp] tool for managing repositories of content types; [http://www.candlepinproject.org/ Candlepin] for subscription management and [https://fedorahosted.org/katello/ Katello] for content management and promotion.
 
-<pre>
-"We looked at technologies out there that are the best for their specific areas, as opposed to building them from scratch, and integrated them into one solution. Customers don't have to be aware that there are five different projects in there that do really cool things," said Joe Fitzgerald, Red Hat general manager for Cloud Management<ref name="news-rh-delivers-satellite-6">news appeared in the [http://www.v3.co.uk/v3-uk/news/2364468/red-hat-delivers-satellite-6-for-unified-cloud-management v3.co.uk journal]</ref></pre>
+<tt>"We looked at technologies out there that are the best for their specific areas, as opposed to building them from scratch, and integrated them into one solution. Customers don't have to be aware that there are five different projects in there that do really cool things,"</tt> said Joe Fitzgerald, Red Hat general manager for Cloud Management<ref name="news-rh-delivers-satellite-6">news appeared in the [http://www.v3.co.uk/v3-uk/news/2364468/red-hat-delivers-satellite-6-for-unified-cloud-management v3.co.uk journal]</ref>
 
 ==== OS Provisioning and OS Installation ====
 

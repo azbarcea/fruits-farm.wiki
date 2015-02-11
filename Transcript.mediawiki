@@ -120,7 +120,7 @@ Default '''package manager'''<ref name="package-management">Package Manager - [h
 
 === Design Description ===
 
-Following the assumption of RHEL 7 (latest) usage, ''Red Hat'' developed <tt>Satellite 6</tt> for '''OS lifecycle management''', by incorporating the functionality of several open source projects where necessary, instead of re-inventing the wheel itself. These include [http://puppetlabs.com/ Puppet] for configuration management; [http://theforeman.org/ Foreman], the [http://www.pulpproject.org/ Pulp] tool for managing repositories of content types; [http://www.candlepinproject.org/ Candlepin] for subscription management across public and private cloud; and [https://fedorahosted.org/katello/ Katello] for content management and promotion.
+Following the assumption of RHEL 7 (latest) usage, ''Red Hat'' developed <tt>Satellite 6</tt> for '''OS lifecycle management''', by incorporating the functionality of several open source projects where necessary, instead of re-inventing the wheel itself. These include [http://puppetlabs.com/ Puppet] for configuration management; [http://theforeman.org/ Foreman], the [http://www.pulpproject.org/ Pulp] tool for managing repositories of content types; [http://www.candlepinproject.org/ Candlepin] for subscription management and [https://fedorahosted.org/katello/ Katello] for content management and promotion.
 
 ==== OS Provisioning and OS Installation ====
 

@@ -5,22 +5,12 @@
 * Variables
 * Classes
 
-== Nodes.pp manifest ==
+== <tt>nodes.pp</tt> manifest ==
 
 <pre>
 /etc/puppet/environments/production/manifests/nodes.pp
-/etc/puppet/environments/production/manifests/all.pp
 </pre>
 
-== Syntax Highlighting with <tt>nano</tt> ==
+== Others ==
 
-<pre>
-$ git clone https://github.com/benpiper/puppet-nano
-$ cp puppet-nano/puppet.nanorc ~/.nanorc
-</pre>
-
-enable ''syntax highlighting'' in all 
-
-<pre>
-find /usr/share/nano/ -iname "*.nanorc" -exec echo include {} \; >> ~/.nanorc
-</pre>
+* enable Puppet Syntax Highlighting (details [https://github.com/azbarcea/linux-scripts/blob/master/noarch/bin/nano here])

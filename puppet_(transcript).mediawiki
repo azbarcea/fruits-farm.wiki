@@ -1,0 +1,26 @@
+== Elements of a Puppet Manifest ==
+
+* Node definitions
+* Resource declarations
+* Variables
+* Classes
+
+== Nodes.pp manifest ==
+
+<pre>
+/etc/puppet/environments/production/manifests/nodes.pp
+/etc/puppet/environments/production/manifests/all.pp
+</pre>
+
+== Syntax Highlighting with <tt>nano</tt> ==
+
+<pre>
+$ git clone https://github.com/benpiper/puppet-nano
+$ cp puppet-nano/puppet.nanorc ~/.nanorc
+</pre>
+
+enable ''syntax highlighting'' in all 
+
+<pre>
+find /usr/share/nano/ -iname "*.nanorc" -exec echo include {} \; >> ~/.nanorc
+</pre>

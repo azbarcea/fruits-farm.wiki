@@ -5,12 +5,15 @@
 * Variables
 * Classes
 
-== <tt>nodes.pp</tt> manifest ==
+* <tt>/etc/puppet/environments/production/manifests/nodes.pp</tt> manifest for environment specific node definition
+* enable Puppet Syntax Highlighting (details [https://github.com/azbarcea/linux-scripts/blob/master/noarch/bin/nano here])
+
+== <tt>clientbucket</tt>
+
+On the *node*: <tt>/var/lib/puppet/clientbucket</tt>
 
 <pre>
-/etc/puppet/environments/production/manifests/nodes.pp
+# puppet filebucket -l --bucket /var/lib/puppet/clientbucket restore <your file that needs to be recovered> <md5 
+hash>
+# puppet filebucket -l --bucket /var/lib/puppet/clientbucket get <md5 hash>
 </pre>
-
-== Others ==
-
-* enable Puppet Syntax Highlighting (details [https://github.com/azbarcea/linux-scripts/blob/master/noarch/bin/nano here])

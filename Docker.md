@@ -7,3 +7,7 @@
 ### Applications
 
 * [simple PaaS](https://github.com/progrium/dokku)
+
+### Resources
+
+* [awsome-docker](https://github.com/veggiemonk/awesome-docker)
